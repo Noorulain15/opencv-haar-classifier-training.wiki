@@ -1,1 +1,2 @@
-![image 002](F:\postive images)![](https://images.search.yahoo.com/yhs/search;_ylt=A0LEVrjK2h9Z1JwACycPxQt.?p=toy+traffic+light+images&fr=yhs-Lkry-newtab&fr2=piv-web&hspart=Lkry&hsimp=yhs-newtab&type=YHS_SI_2700#id=1&iurl=http%3A%2F%2Fmedia-cache-ak0.pinimg.com%2F736x%2F1b%2Fe2%2F79%2F1be27911c736f98d7f79ee0c14d7057a.jpg&action=click)![image001](F:\resized positive images by shan ibrahim from lahore)Welcome to the opencv-haar-classifier-training wiki!
+
+![image 001](https://images.search.yahoo.com/yhs/search;_ylt=A0LEVrjK2h9Z1JwACycPxQt.?p=toy+traffic+light+images&fr=yhs-Lkry-newtab&fr2=piv-web&hspart=Lkry&hsimp=yhs-newtab&type=YHS_SI_2700#id=1&iurl=http%3A%2F%2Fmedia-cache-ak0.pinimg.com%2F736x%2F1b%2Fe2%2F79%2F1be27911c736f98d7f79ee0c14d7057a.jpg&action=click)
